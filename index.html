@@ -2,24 +2,131 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Sihinkosite OS & Software</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIHINKOSITE LABS — SihinkoRufus</title>
+    <style>
+        body {
+            background-color: #05070f;
+            color: #e2e8f0;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        .container {
+            text-align: center;
+            background: linear-gradient(135deg, #0d1527 0%, #070a16 100%);
+            border: 2px solid #1e3a8a;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 600px;
+            width: 90%;
+            box-shadow: 0 0 40px rgba(59, 130, 246, 0.15);
+        }
+        .logo {
+            font-size: 4.5em;
+            margin-bottom: 15px;
+        }
+        h1 {
+            font-size: 3em;
+            color: #ffffff;
+            margin: 0 0 10px 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(255,255,255,0.2);
+        }
+        .subtitle {
+            font-size: 1.1em;
+            color: #64748b;
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+        .features {
+            text-align: left;
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid #1e293b;
+            padding: 20px 25px;
+            border-radius: 12px;
+            margin-bottom: 35px;
+        }
+        .features h3 {
+            margin-top: 0;
+            color: #3b82f6;
+            font-size: 1.2em;
+        }
+        .features ul {
+            padding-left: 20px;
+            margin: 0;
+            line-height: 1.8;
+            color: #94a3b8;
+        }
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 100%);
+            color: #ffffff;
+            font-size: 1.3em;
+            font-weight: 700;
+            text-decoration: none;
+            padding: 18px 50px;
+            border-radius: 10px;
+            border: 1px solid #60a5fa;
+            box-shadow: 0 0 25px rgba(59, 130, 246, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.2s ease-in-out;
+        }
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 35px rgba(59, 130, 246, 0.6);
+            background: linear-gradient(90deg, #2563eb 0%, #60a5fa 100%);
+        }
+        .version-info {
+            color: #475569;
+            font-size: 0.85em;
+            margin-top: 12px;
+            font-weight: 500;
+        }
+        .footer {
+            margin-top: 40px;
+            color: #334155;
+            font-size: 0.85em;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
 </head>
-<body style="background-color: #0b0f19; color: #f3f4f6; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: center; padding: 50px 20px;">
-    
-    <h1 style="color: #3b82f6; font-size: 2.8em; letter-spacing: 1px;">SIHINKOSITE LABS 💻</h1>
-    <p style="font-size: 1.3em; color: #9ca3af;">Кастомные сборки операционных систем и полезный софт</p>
-    
-    <div style="background-color: #1e293b; padding: 30px; border-radius: 12px; display: inline-block; max-width: 650px; text-align: left; margin-top: 30px; border: 1px solid #334155; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);">
-        <h2 style="color: #60a5fa; margin-top: 0; font-size: 1.6em;">Мои проекты и разработки:</h2>
-        <p style="color: #cbd5e1; line-height: 1.6;">Сайт создан полностью вручную на чистом коде. Здесь будут публиковаться мои независимые проекты:</p>
-        <ul style="list-style-type: none; padding-left: 0;">
-            <li style="margin-bottom: 15px; font-size: 1.1em;">🛠️ <b>Собственные кастомные сборки OS:</b> Максимально оптимизированные и легкие системы без мусора.</li>
-            <li style="margin-bottom: 15px; font-size: 1.1em;">🐍 <b>Аналог Rufus на Python:</b> Утилита на чистом коде для быстрой записи ISO-образов на флешки.</li>
-            <li style="margin-bottom: 15px; font-size: 1.1em;">🚀 <b>Системные твикеры:</b> Скрипты и программы для тонкой настройки Windows и отключения телеметрии.</li>
-        </ul>
+<body>
+
+    <div class="container">
+        <!-- Логотип -->
+        <div class="logo">💻</div>
+
+        <!-- Название проекта -->
+        <h1>SihinkoRufus</h1>
+        <div class="subtitle">ОФИЦИАЛЬНАЯ СБОРКА УТИЛИТЫ</div>
+
+        <!-- Блок описания в стиле Adderly -->
+        <div class="features">
+            <h3>ОПИСАНИЕ И ВОЗМОЖНОСТИ:</h3>
+            <ul>
+                <li>Написано полностью на Python без использования ИИ</li>
+                <li>Автоматический вечный мониторинг всех USB-портов ПК</li>
+                <li>Быстрое форматирование флешки в файловую систему FAT32</li>
+                <li>Блокировка случайного выбора системных жестких дисков</li>
+            </ul>
+        </div>
+
+        <!-- Кнопка со ссылкой на твой репозиторий files -->
+        <a href="https://githubusercontent.com" download class="download-btn">СКАЧАТЬ (.EXE)</a>
+        <div class="version-info">ВЕРСИЯ 1.0 • СБОРКА SIHINKOSITE LABS</div>
     </div>
 
-    <p style="margin-top: 50px; color: #4b5563; font-size: 0.9em;">Разработано самостоятельно • Мне 8 лет • Без ИИ</p>
+    <div class="footer">DEVELOPED BY SIHINKOSITE • AGE: 8</div>
 
 </body>
 </html>
